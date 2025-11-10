@@ -15,6 +15,9 @@ import ProjectDetail from "./pages/ProjectDetail";
 import NotFound from "./pages/NotFound";
 import ProfileStudent from "@/pages/ProfileStudent"
 import ProfileBusiness from "@/pages/ProfileBusiness"
+import AIMatch from "@/pages/AIMatch";
+import JobDetailPage from "./pages/JobDetail";
+
 
 const App = () => (
   
@@ -27,6 +30,7 @@ const App = () => (
       <Routes>
         <Route path="/" element={<Index />} />
         <Route path="/jobs" element={<Jobs />} />
+        <Route path="/jobs/:id" element={<JobDetailPage />} />
         <Route path="/features" element={<FeaturesPage />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
@@ -36,6 +40,7 @@ const App = () => (
         <Route path="/projects/:id" element={<ProjectDetail />} />
         <Route path="/profile/student" element={<ProfileStudent />} />
         <Route path="/profile/business" element={<ProfileBusiness />} />
+        <Route path="/ai-match" element={<AIMatch />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
